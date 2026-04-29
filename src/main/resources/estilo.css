@@ -1,15 +1,13 @@
-.button-5:hover,
-.button-5:focus {
-    background-color: #fb8332;
-    box-shadow: rgba(0, 0, 0, 0.1) 0 4px 12px;
+.painel-superior{
+    -fx-background-color:#054584 ;
 }
 
-.button-5:hover {
-    transform: translateY(-1px);
+.btn-laranja {
+    -fx-background-color:#e4891b;
+    -fx-font-family: SansSerif;
+    -fx-font-weight: bold;
 }
 
-.button-5:active {
-    background-color: #c85000;
-    box-shadow: rgba(0, 0, 0, .06) 0 2px 4px;
-    transform: translateY(0);
+.btn-laranja:hover{
+    -fx-background-color: #ba7119;
 }

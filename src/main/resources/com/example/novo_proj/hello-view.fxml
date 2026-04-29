@@ -5,39 +5,68 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.novo_proj.HelloApplication">
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" stylesheets="@../../../estilo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.novo_proj.HelloApplication">
    <center>
-      <VBox prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
+      <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0" BorderPane.alignment="CENTER">
          <children>
+            <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@imagens/Design%20sem%20nome%20(1).png" />
+               </image>
+               <VBox.margin>
+                  <Insets top="-10.0" />
+               </VBox.margin>
+            </ImageView>
             <Label text="ACESSO">
                <VBox.margin>
-                  <Insets left="280.0" top="21.0" />
+                  <Insets top="15.0" />
                </VBox.margin>
+               <font>
+                  <Font name="SansSerif Bold" size="15.0" />
+               </font>
             </Label>
-            <Label text="EMAIL">
+            <Label alignment="TOP_CENTER" graphicTextGap="0.0" prefHeight="19.0" prefWidth="500.0" text="EMAIL" textOverrun="CENTER_ELLIPSIS">
                <VBox.margin>
-                  <Insets left="100.0" top="17.0" />
+                  <Insets top="50.0" />
                </VBox.margin>
+               <padding>
+                  <Insets bottom="4.0" left="-460.0" />
+               </padding>
+               <font>
+                  <Font name="SansSerif Bold" size="12.0" />
+               </font>
             </Label>
             <TextField>
                <VBox.margin>
-                  <Insets left="100.0" right="100.0" top="-2.0" />
+                  <Insets left="150.0" right="150.0" />
                </VBox.margin>
             </TextField>
-            <Label text="SENHA">
+            <Label alignment="TOP_CENTER" graphicTextGap="0.0" layoutX="160.0" layoutY="207.0" prefHeight="19.0" prefWidth="500.0" text="SENHA" textOverrun="CENTER_ELLIPSIS">
+               <padding>
+                  <Insets bottom="4.0" left="-460.0" />
+               </padding>
+               <font>
+                  <Font name="SansSerif Bold" size="12.0" />
+               </font>
                <VBox.margin>
-                  <Insets left="100.0" top="20.0" />
+                  <Insets top="20.0" />
                </VBox.margin>
             </Label>
             <PasswordField>
                <VBox.margin>
-                  <Insets left="100.0" right="100.0" />
+                  <Insets left="150.0" right="150.0" />
                </VBox.margin>
             </PasswordField>
-            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="110.0" text="Button">
+            <Hyperlink text="Esqueceu a senha?">
                <VBox.margin>
-                  <Insets left="280.0" top="34.0" />
+                  <Insets top="10.0" />
+               </VBox.margin>
+            </Hyperlink>
+            <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="110.0" styleClass="btn-laranja" text="ENTRAR">
+               <VBox.margin>
+                  <Insets top="34.0" />
                </VBox.margin>
             </Button>
          </children>
@@ -48,10 +77,21 @@
       </VBox>
    </center>
    <top>
-      <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
-         <image>
-            <Image url="@imagens/senac.png" />
-         </image>
-      </ImageView>
+      <HBox alignment="CENTER" prefHeight="50.0" prefWidth="600.0" styleClass="painel-superior" BorderPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="50.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true" translateX="-150.0">
+               <image>
+                  <Image url="@imagens/senac.png" />
+               </image>
+               <HBox.margin>
+                  <Insets left="12.0" />
+               </HBox.margin>
+            </ImageView>
+            <Label alignment="CENTER" contentDisplay="CENTER" text="Sistema de Gerenciamento de Estoque da Cozinha" textFill="WHITE">
+               <font>
+                  <Font name="Arial" size="18.0" />
+               </font>
+            </Label>
+         </children></HBox>
    </top>
 </BorderPane>
